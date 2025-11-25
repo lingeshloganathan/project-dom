@@ -1,0 +1,15 @@
+type,text,href,selector,purpose,category
+button,Save,,button,Unknown,Other
+button,Cancel,,button,Unknown,Other
+button,Back,,button,Unknown,Other
+button,Continue,,button,Unknown,Other
+button,,,[title],Unknown,Other
+button,,,[title],Unknown,Other
+link,Edit List,javascript:void(0);,,Unknown,Other
+link,,javascript:void(0);,,Unknown,Other
+link,Forgot Your Password?,/secur/forgotpassword.jsp?locale=uk,,Unknown,Other
+link,Use Custom Domain,javascript:void(0);,,Unknown,Other
+link,Log In with Email,https://welcome.salesforce.com?ref=lsc,,Unknown,Other
+link,Try for Free,https://www.salesforce.com/uk/form/trial/freetrial.jsp?d=70130000000DYtl,,Unknown,Other
+link,Log In with a Different Username,javascript:void(0);,,Unknown,Other
+link,Privacy,https://www.salesforce.com/uk/company/privacy,,Unknown,Other

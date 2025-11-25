@@ -1,0 +1,16 @@
+index,tag,component,events,reason
+,a,,click,has role='button' and is an anchor tag
+,a,,click,has role='button' and is an anchor tag
+,button,,click,tag='button'
+,button,,click,attrs.type='button'
+,button,,click,attrs.type='button'
+,a,,click,role='button'
+,button,,click,tag='button'
+,button,,click,tag='button'
+,a,,click,has role='button'
+,button,,click,is a button tag
+,a,,click,has role='button'
+,a,,click,has role='button'
+,button,,click,has type='button'
+,button,,click,has type='button'
+,button,,click,has type='button'
