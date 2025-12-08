@@ -8,12 +8,12 @@ from google.genai.types import Content, Part
 app = Flask(__name__)
 CORS(app)
 
-client = genai.Client(api_key="")
+client = genai.Client(api_key="AIzaSyADTDMi5ciFpM-t-svyymMXXiWHoV4wnXE")
 
 
 def extract_json(text):
     match = re.search(r"\{.*\}", text, re.DOTALL)
-    if match:
+    if match:   
         return json.loads(match.group(0))
     return {"buttons": []}
 
